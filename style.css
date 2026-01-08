@@ -1,0 +1,35 @@
+ 
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .overlay {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* bg is using only the blur the backgroung othervise there no need to write the extra class of bg */
+        .bg {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background-image: url("/images/coding.jpg");
+            background-size: cover;
+            background-position: center;
+            filter: blur(8px);
+            z-index: -1;
+        }
+
+        .cart {
+            border: 5px solid green;
+            color: white;
+            padding: 30px;
+            width: auto;
+        }
+    
